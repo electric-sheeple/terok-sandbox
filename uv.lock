@@ -2779,8 +2779,8 @@ requires-dist = [
 
 [[package]]
 name = "terok-util"
-version = "0.5.1.dev195+g0d1688f9d"
-source = { git = "https://github.com/electric-sheeple/terok-util.git?rev=feat%2Fapi-methods#0d1688f9db671131fdefe417a221e29fe4d876bd" }
+version = "0.5.1.dev196+g6b8c8262a"
+source = { git = "https://github.com/electric-sheeple/terok-util.git?rev=feat%2Fapi-methods#6b8c8262a65b2ec03a891d1bc40ec42ffb618986" }
 dependencies = [
     { name = "jinja2" },
     { name = "packaging" },
